@@ -1,0 +1,4 @@
+/* Editor-only tweaks: keep the preview close to the front end. */
+.editor-styles-wrapper .rahco-service-status {
+	min-height: 3em;
+}

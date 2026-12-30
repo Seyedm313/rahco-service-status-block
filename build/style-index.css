@@ -1,0 +1,40 @@
+.rahco-service-status {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5em;
+	padding: 1em 1.25em;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 8px;
+}
+
+.rahco-service-status__dot {
+	width: 0.75em;
+	height: 0.75em;
+	border-radius: 50%;
+	background: #2e9e4f;
+	flex: none;
+}
+
+.rahco-service-status--degraded .rahco-service-status__dot {
+	background: #e0a100;
+}
+
+.rahco-service-status--down .rahco-service-status__dot {
+	background: #d63638;
+}
+
+.rahco-service-status__name {
+	font-weight: 600;
+}
+
+.rahco-service-status__message,
+.rahco-service-status__updated {
+	flex-basis: 100%;
+	margin: 0;
+}
+
+.rahco-service-status__updated {
+	opacity: 0.7;
+	font-size: 0.875em;
+}
